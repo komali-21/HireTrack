@@ -17,6 +17,7 @@ import AdminDashboard from "./pages/AdminDashboard";
 import AdminJobs from "./pages/AdminJobs";
 import AdminCandidates from "./pages/AdminCandidates";
 import AdminRecruiters from "./pages/AdminRecruiters";
+import { Analytics } from "@vercel/analytics/react";
 
 function App() {
   return (
@@ -56,6 +57,7 @@ function App() {
         <Route path="/admin-candidates" element={<AdminCandidates />} />
         <Route path="/admin-recruiters" element={<AdminRecruiters />} />
       </Routes>
+      <Analytics /> 
     </BrowserRouter>
   );
 }
